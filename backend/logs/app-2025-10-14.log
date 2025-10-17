@@ -1,0 +1,41 @@
+[2025-10-14T20:14:21.833Z] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter {"stack":"TypeError: Cannot set property query of #<IncomingMessage> which has only a getter\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:113:18\n    at Array.forEach (<anonymous>)\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:110:44\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:291:5)\n    at cookieParser (C:\\Business-GROWTH\\backend\\node_modules\\cookie-parser\\index.js:57:14)\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-10-14T20:14:32.203Z] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter {"stack":"TypeError: Cannot set property query of #<IncomingMessage> which has only a getter\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:113:18\n    at Array.forEach (<anonymous>)\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:110:44\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:291:5)\n    at cookieParser (C:\\Business-GROWTH\\backend\\node_modules\\cookie-parser\\index.js:57:14)\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-10-14T20:14:32.207Z] ERROR: Cannot set property query of #<IncomingMessage> which has only a getter {"stack":"TypeError: Cannot set property query of #<IncomingMessage> which has only a getter\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:113:18\n    at Array.forEach (<anonymous>)\n    at C:\\Business-GROWTH\\backend\\node_modules\\express-mongo-sanitize\\index.js:110:44\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:342:13)\n    at C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Business-GROWTH\\backend\\node_modules\\router\\index.js:291:5)\n    at cookieParser (C:\\Business-GROWTH\\backend\\node_modules\\cookie-parser\\index.js:57:14)\n    at Layer.handleRequest (C:\\Business-GROWTH\\backend\\node_modules\\router\\lib\\layer.js:152:17)"}
+[2025-10-14T20:33:10.643Z] INFO: Connexion MongoDB établie
+[2025-10-14T20:33:10.659Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T20:33:40.149Z] INFO: Connexion MongoDB établie
+[2025-10-14T20:33:40.157Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T20:34:02.961Z] INFO: Connexion MongoDB établie
+[2025-10-14T20:34:02.964Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:03:00.866Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:03:00.870Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:03:06.690Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:03:06.693Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:03:33.540Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:03:33.544Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:03:41.731Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:03:41.736Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:04:08.989Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:04:08.994Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:04:30.662Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:04:30.670Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:04:55.462Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:04:55.469Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:05:16.556Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:05:16.561Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:05:35.522Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:05:35.535Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:05:59.391Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:05:59.395Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:06:19.303Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:06:19.307Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:06:38.054Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:06:38.058Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:23:56.436Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:23:56.444Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:24:10.435Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:24:10.442Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:24:27.922Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:24:27.930Z] INFO: API Business GROWTH lancée sur le port 5000
+[2025-10-14T21:24:33.898Z] INFO: Connexion MongoDB établie
+[2025-10-14T21:24:33.903Z] INFO: API Business GROWTH lancée sur le port 5000
